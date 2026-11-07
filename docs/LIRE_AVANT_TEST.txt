@@ -1,0 +1,102 @@
+MANDRAGORE — TROIS DES PASSIFS V19 — 22 octobre 2026
+
+CONTENU ET DIMENSIONS
+Un D12 PUC : encombrement maximal 37,37 mm (enveloppe nominale 38 mm).
+Un D20 PUC : encombrement maximal 47,38 mm (enveloppe nominale 48 mm).
+Un D6 magnétique : côté 20 mm, diagonale arrondie maximale 32,87 mm.
+Les trois modèles ont des arêtes et sommets arrondis, rayon 1,2 mm, en TPU.
+Les dimensions maximales comprennent l'ensemble du dé, pas seulement une face.
+
+D12 / D20 : LES POINTS NE SONT PAS DES CHIFFRES
+Chaque face porte trois contacts circulaires conducteurs de diamètre 5 mm.
+Les distances entre leurs centres codent la face. Il y a 32 triangles distincts
+sur l'ensemble des deux dés ; leur distinction physique reste à mesurer.
+Une piste triangulaire relie les trois contacts, sous 1 mm de PLA isolant.
+La piste fait 1,3 mm de large et 0,6 mm d'épaisseur. Les circuits de deux faces
+différentes sont isolés. Isolation minimale calculée : D12 0,70 mm ; D20 1,29 mm.
+Ces deux dés sont imprimés chacun en UN BLOC, SANS AIMANT, sans assemblage.
+Les petits chiffres gravés donnent la valeur à lire. On peut peindre uniquement
+les creux des chiffres, sans déborder sur les contacts ni vernir toute la face.
+Les cartes CARTE_D12.png et CARTE_D20.png donnent face posée / résultat du dessus.
+
+D6 : UN SEUL AIMANT, DEUX COQUES
+Utiliser un disque en néodyme NdFeB de diamètre 5 mm, épaisseur 2 mm, aimanté
+AXIALEMENT : un pôle sur chaque grande face circulaire. Un seul aimant suffit.
+Le logement central mesure Ø 5,4 x 2,4 mm ; son axe oblique est imposé par les
+coques. Ne pas le remplacer par un logement aligné sur une face du cube.
+Trois pions asymétriques guident l'assemblage. Ajuster et essayer à sec, puis
+immobiliser l'aimant avec une petite quantité de colle adaptée au PLA et au
+nickelage. Coller la jonction des coques. L'aimant ne doit ni bouger ni sortir.
+Son sens nord/sud importe peu pour ce premier exemplaire, qui sera appris après
+assemblage. Changer son sens ou son emplacement impose un nouvel apprentissage.
+Ne pas ajouter de vis en acier ni d'aimants de fermeture.
+
+ACHAT DE L'AIMANT — REFERENCES VERIFIEES LE 22/10/2026
+Option Amazon documentée : FIRST4MAGNETS / Magnet Expert F0502-N35-50,
+disques 5 x 2 mm, grade N35, lot de 50, affiché 13,12 EUR lors de la consultation.
+https://www.amazon.fr/dp/B00TACMMP0
+Le fabricant confirme les dimensions et les pôles sur les faces opposées :
+https://www.first4magnets.com/product/5mm-dia-x-2mm-thick-n35-neodymium-magnet-051kg-pull-19444
+N35 convient au logement et constitue une option pour cet ESSAI ; la marge du
+signal sur le Nexus n'est pas encore mesurée. Aucun achat n'a été effectué.
+Option plus forte N52, même logement, aimantation axiale explicitement indiquée :
+https://www.magnet60.com/aimants-ronds/12-aimant-5mm-2mm.html
+La référence Delaga N52 5 x 2 mm trouvée sur Amazon n'a pas été retenue en priorité,
+car son axe d'aimantation n'était pas précisé dans la fiche consultée.
+
+BAMBU STUDIO
+Ouvrir 01_TROIS_DES_PUC5_ET_AIMANT.3mf comme PROJET complet.
+Le plateau comporte quatre objets imprimés : D12, D20 et les deux coques du D6.
+02_D12_D20_PUC5_SEULS.3mf contient uniquement les deux dés PUC.
+Les fichiers individuels permettent aussi de séparer les impressions.
+Filament 1 : TPU for AMS, arêtes ; filament 2 : PLA ordinaire, corps ;
+filament 4 : Protoplasta conducteur, contacts et pistes. Le filament 3 est inutilisé.
+Les profils de filaments sont conservés, contrôlés contre la référence approuvée.
+PLA : remplissage 20 %, 3 parois, 5 couches dessus/dessous ; couches de 0,2 mm.
+Conducteur et TPU : 100 %, vitesses des pièces limitées à 18 et 30 mm/s respectivement.
+Supports PLA depuis le plateau, bordure de 3 mm ; purges dans les objets désactivées.
+Le tranchage final et l'impression sont laissés à l'utilisateur à sa demande.
+Retirer soigneusement les supports et résidus : les contacts doivent être propres
+et affleurants. Vérifier les chiffres et les contacts dans l'aperçu tranché.
+Les 3MF sont les fichiers de référence, avec volumes indexés et matières attribuées.
+Les STL intermédiaires du dossier de travail ne font pas partie de cette livraison :
+ils perdent la topologie des sommets et ne doivent pas remplacer les 3MF.
+
+NEXUS LAB 1.5.0 — MESURES
+APK compilé, tests logiciels synthétiques passés et mise à jour installée sur le
+Nexus 5 connecté. Pas de nouvel essai physique avec un dé réalisé à ce stade.
+
+PUC : menu « Dés PUC / ITSY — apprendre / test aveugle ».
+Choisir le D12 ou D20 V19. Calibrer écran vide. Commencer en condition RELACHE
+SANS MAIN. Apprendre au moins trois poses, avec positions et angles différents,
+pour CHAQUE valeur du dessus. Tester ensuite sur de nouvelles poses à l'aveugle.
+Les apprentissages tenu / relâché sont séparés. L'ancien catalogue ITSY reste
+disponible ; ses mesures précédentes sont conservées, mais l'ancien apprentissage
+n'est pas chargé avec le nouveau catalogue. Le bouton Exporter fournit les mesures.
+
+D6 : menu « D6 aimant — zone fixe / test aveugle ».
+Poser le téléphone immobile sur une table non métallique, loin des autres aimants.
+Choisir un emplacement précis pour le centre du dé et le conserver. Calibrer
+SANS AIMANT à proximité. Apprendre 12 angles différents par valeur du DESSUS,
+en tournant d'environ 30 degrés entre les poses tout en gardant le même centre.
+Cela fait au moins 72 poses d'apprentissage. Retirer la main avant chaque mesure.
+Le premier essai se fait en POSANT le dé : aucune lecture après lancer libre
+n'est encore validée. La zone fixe élimine une inconnue de cette première expérience.
+Les six faces doivent être apprises ; un signal faible, instable ou ambigu est
+rejeté. Les distances en µT et les marges ne sont pas des probabilités.
+Après chaque test aveugle, déclarer le résultat réel : la prédiction a déjà été
+enregistrée et cette déclaration n'entraîne pas le modèle.
+Exporter les mesures magnétiques avec le bouton dédié. Chaque fichier contient
+les trois axes, les horodatages, la référence, les conditions et le résultat.
+Ne pas déplacer le téléphone, le câble ou la zone pendant une campagne. Une
+nouvelle calibration ouvre une nouvelle campagne ; les fichiers anciens restent
+conservés. Quitter puis rouvrir ce mode demande un nouvel apprentissage en mémoire.
+
+LIMITES
+La géométrie fermée des 3MF, les contacts, l'isolation, le logement et les matières
+ont été contrôlés. Ces contrôles NE prouvent ni la détection PUC sans main, ni
+la reconnaissance des six faces magnétiques, ni l'équilibrage des dés.
+La lecture d'un aimant seul à une position libre n'est pas implémentée.
+L'entraînement ne peut pas recréer un signal absent ou des faces indiscernables.
+Commencer par les mesures sur objets réellement imprimés, avec des contrôles
+écran vide et objet inconnu, avant de conclure ou de réduire encore les dimensions.

@@ -1,0 +1,1322 @@
+[
+  {
+    "watertight": true,
+    "overlap_mm3": {
+      "0-1": 0.0031123400748906296,
+      "0-2": 1.307641681398581e-13,
+      "1-2": 0.0
+    },
+    "volumes_mm3": [
+      31924.249529040924,
+      2048.598333150405,
+      1039.9182592167383
+    ],
+    "model_id": "V19_D20_PUC5_48mm_A",
+    "die_type": "D20",
+    "technology": "PUC5",
+    "serial": "A",
+    "nominal_max_span_mm": 48,
+    "actual_max_span_mm": 47.37981941959408,
+    "faces": [
+      {
+        "bottom_face": 1,
+        "top_result": 20,
+        "triangle_sides_mm": [
+          7,
+          7,
+          9
+        ],
+        "pad_centers_face_mm": [
+          [
+            2.5085756468171017,
+            0.4344249676910945
+          ],
+          [
+            -2.220446049250313e-16,
+            6.969487953171507
+          ],
+          [
+            -4.362572040975423,
+            -0.902485445367105
+          ]
+        ],
+        "normal": [
+          -0.934172358891826,
+          -0.35682208995868125,
+          -0.0
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 12.871973398538612
+      },
+      {
+        "bottom_face": 2,
+        "top_result": 19,
+        "triangle_sides_mm": [
+          7,
+          8,
+          10
+        ],
+        "pad_centers_face_mm": [
+          [
+            2.6714736749370425,
+            0.15227730653457439
+          ],
+          [
+            0.16289802811994047,
+            6.687340292014987
+          ],
+          [
+            -5.07945843525217,
+            -1.828392131619557
+          ]
+        ],
+        "normal": [
+          -0.934172358891826,
+          0.35682208995868125,
+          -0.0
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 13.515732423634544
+      },
+      {
+        "bottom_face": 3,
+        "top_result": 18,
+        "triangle_sides_mm": [
+          7,
+          8,
+          8
+        ],
+        "pad_centers_face_mm": [
+          [
+            3.826655965729517,
+            0.3415253974414314
+          ],
+          [
+            0.32665596572951866,
+            6.403703223932503
+          ],
+          [
+            -4.153311931459038,
+            -0.22425933179757118
+          ]
+        ],
+        "normal": [
+          -0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 12.979967897188555
+      },
+      {
+        "bottom_face": 4,
+        "top_result": 17,
+        "triangle_sides_mm": [
+          7,
+          7,
+          8
+        ],
+        "pad_centers_face_mm": [
+          [
+            2.93986326865413,
+            0.4140969188098944
+          ],
+          [
+            0.0927067671235281,
+            6.8089151223081
+          ],
+          [
+            -4.045547563830726,
+            -0.037605971819804296
+          ]
+        ],
+        "normal": [
+          -0.5773502691896257,
+          -0.5773502691896257,
+          0.5773502691896257
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 11.985410832484856
+      },
+      {
+        "bottom_face": 5,
+        "top_result": 16,
+        "triangle_sides_mm": [
+          7,
+          7,
+          10
+        ],
+        "pad_centers_face_mm": [
+          [
+            1.811733315717646,
+            0.20800716914802897
+          ],
+          [
+            0.0,
+            6.969487953171507
+          ],
+          [
+            -4.911365117223248,
+            -1.741338223794871
+          ]
+        ],
+        "normal": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          -0.5773502691896257
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 13.710826176966378
+      },
+      {
+        "bottom_face": 6,
+        "top_result": 15,
+        "triangle_sides_mm": [
+          7,
+          8,
+          9
+        ],
+        "pad_centers_face_mm": [
+          [
+            3.3059624866091264,
+            0.5106895710465413
+          ],
+          [
+            0.12802898843229937,
+            6.747735240365117
+          ],
+          [
+            -4.562648335016128,
+            -0.933250780145968
+          ]
+        ],
+        "normal": [
+          -0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 12.868610821625253
+      },
+      {
+        "bottom_face": 7,
+        "top_result": 14,
+        "triangle_sides_mm": [
+          8,
+          9,
+          10
+        ],
+        "pad_centers_face_mm": [
+          [
+            0.9603029652904278,
+            5.3061944266294345
+          ],
+          [
+            -4.392741885580438,
+            -0.6389641771897205
+          ],
+          [
+            5.431711343976251,
+            -2.5044718132644594
+          ]
+        ],
+        "normal": [
+          -0.35682208995868125,
+          -0.0,
+          -0.934172358891826
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 14.824453229556688
+      },
+      {
+        "bottom_face": 8,
+        "top_result": 13,
+        "triangle_sides_mm": [
+          7,
+          9,
+          9
+        ],
+        "pad_centers_face_mm": [
+          [
+            4.143567769390844,
+            -0.20738194801828058
+          ],
+          [
+            0.6435677693908463,
+            5.854795878472791
+          ],
+          [
+            -4.787135538781692,
+            -1.3220740227169934
+          ]
+        ],
+        "normal": [
+          -0.35682208995868125,
+          0.0,
+          0.934172358891826
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 13.930703308172536
+      },
+      {
+        "bottom_face": 9,
+        "top_result": 12,
+        "triangle_sides_mm": [
+          8,
+          9,
+          9
+        ],
+        "pad_centers_face_mm": [
+          [
+            4.1709021983440175,
+            -0.2547265677610544
+          ],
+          [
+            -0.1862100817761987,
+            6.4546379758023384
+          ],
+          [
+            -4.76923222640403,
+            -1.291064576055105
+          ]
+        ],
+        "normal": [
+          -0.0,
+          -0.934172358891826,
+          -0.35682208995868125
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 13.940134424748049
+      },
+      {
+        "bottom_face": 10,
+        "top_result": 11,
+        "triangle_sides_mm": [
+          8,
+          8,
+          8
+        ],
+        "pad_centers_face_mm": [
+          [
+            -4.0,
+            0.041284722895998716
+          ],
+          [
+            3.9999999999999996,
+            0.041284722895998716
+          ],
+          [
+            -2.563950248511419e-16,
+            6.969487953171507
+          ]
+        ],
+        "normal": [
+          -0.0,
+          -0.934172358891826,
+          0.35682208995868125
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 13.0
+      },
+      {
+        "bottom_face": 11,
+        "top_result": 10,
+        "triangle_sides_mm": [
+          7,
+          8,
+          11
+        ],
+        "pad_centers_face_mm": [
+          [
+            2.1631189606246313,
+            0.3120923391054313
+          ],
+          [
+            0.0,
+            6.969487953171507
+          ],
+          [
+            -5.249317893296069,
+            -2.697189948523663
+          ]
+        ],
+        "normal": [
+          -0.0,
+          0.934172358891826,
+          -0.35682208995868125
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 14.66667790169517
+      },
+      {
+        "bottom_face": 12,
+        "top_result": 9,
+        "triangle_sides_mm": [
+          7,
+          10,
+          10
+        ],
+        "pad_centers_face_mm": [
+          [
+            4.255809036141219,
+            -0.4017895247358154
+          ],
+          [
+            0.44333579103602894,
+            5.468904450882152
+          ],
+          [
+            -5.506671613613607,
+            -2.56834706220455
+          ]
+        ],
+        "normal": [
+          0.0,
+          0.934172358891826,
+          0.35682208995868125
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 14.762480649754826
+      },
+      {
+        "bottom_face": 13,
+        "top_result": 8,
+        "triangle_sides_mm": [
+          7,
+          9,
+          10
+        ],
+        "pad_centers_face_mm": [
+          [
+            3.5747134703598378,
+            0.045199212606191974
+          ],
+          [
+            0.39677997218301053,
+            6.2822448819247665
+          ],
+          [
+            -5.186568435210567,
+            -2.013912093546201
+          ]
+        ],
+        "normal": [
+          0.35682208995868125,
+          0.0,
+          -0.934172358891826
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 13.761281905570405
+      },
+      {
+        "bottom_face": 14,
+        "top_result": 7,
+        "triangle_sides_mm": [
+          7,
+          7,
+          7
+        ],
+        "pad_centers_face_mm": [
+          [
+            -3.5000000000000004,
+            0.9073101266804375
+          ],
+          [
+            3.4999999999999996,
+            0.9073101266804375
+          ],
+          [
+            -2.563950248511419e-16,
+            6.969487953171507
+          ]
+        ],
+        "normal": [
+          0.35682208995868125,
+          -0.0,
+          0.934172358891826
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 12.0
+      },
+      {
+        "bottom_face": 15,
+        "top_result": 6,
+        "triangle_sides_mm": [
+          7,
+          9,
+          12
+        ],
+        "pad_centers_face_mm": [
+          [
+            2.186055633488661,
+            0.2442846564668928
+          ],
+          [
+            0.022936672864029894,
+            6.901680270532968
+          ],
+          [
+            -6.011435455656792,
+            -3.470703882328471
+          ]
+        ],
+        "normal": [
+          0.5773502691896257,
+          -0.5773502691896257,
+          -0.5773502691896257
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 15.37238415286144
+      },
+      {
+        "bottom_face": 16,
+        "top_result": 5,
+        "triangle_sides_mm": [
+          7,
+          10,
+          11
+        ],
+        "pad_centers_face_mm": [
+          [
+            3.828427124746188,
+            0.33845766003627265
+          ],
+          [
+            0.3284271247461902,
+            6.400635486527344
+          ],
+          [
+            -5.6568542494923815,
+            -2.828471017961204
+          ]
+        ],
+        "normal": [
+          0.5773502691896257,
+          -0.5773502691896257,
+          0.5773502691896257
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 14.48528137423857
+      },
+      {
+        "bottom_face": 17,
+        "top_result": 4,
+        "triangle_sides_mm": [
+          8,
+          8,
+          9
+        ],
+        "pad_centers_face_mm": [
+          [
+            -0.6793323570105465,
+            5.792849795603717
+          ],
+          [
+            -4.67933235701055,
+            -1.1353534346717908
+          ],
+          [
+            4.296164714021102,
+            -0.47168760919765584
+          ]
+        ],
+        "normal": [
+          0.5773502691896257,
+          0.5773502691896257,
+          -0.5773502691896257
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 13.97549707103165
+      },
+      {
+        "bottom_face": 18,
+        "top_result": 3,
+        "triangle_sides_mm": [
+          8,
+          10,
+          11
+        ],
+        "pad_centers_face_mm": [
+          [
+            4.124297664130214,
+            -0.17400514663966926
+          ],
+          [
+            0.12429766413021642,
+            6.75419808363584
+          ],
+          [
+            -5.561095328260434,
+            -2.6626117011094843
+          ]
+        ],
+        "normal": [
+          0.5773502691896257,
+          0.5773502691896257,
+          0.5773502691896257
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 14.685392992390648
+      },
+      {
+        "bottom_face": 19,
+        "top_result": 2,
+        "triangle_sides_mm": [
+          7,
+          9,
+          11
+        ],
+        "pad_centers_face_mm": [
+          [
+            2.9242433492330746,
+            0.44115141285729464
+          ],
+          [
+            0.07708684770247232,
+            6.8359696163555
+          ],
+          [
+            -5.538138246511673,
+            -2.6228488691271195
+          ]
+        ],
+        "normal": [
+          0.934172358891826,
+          -0.35682208995868125,
+          0.0
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 14.45881848548262
+      },
+      {
+        "bottom_face": 20,
+        "top_result": 1,
+        "triangle_sides_mm": [
+          8,
+          10,
+          10
+        ],
+        "pad_centers_face_mm": [
+          [
+            4.261990876899279,
+            -0.41249678701307735
+          ],
+          [
+            -0.4402911414405055,
+            6.059639167986502
+          ],
+          [
+            -5.5039133627283325,
+            -2.563569631531234
+          ]
+        ],
+        "normal": [
+          0.934172358891826,
+          0.35682208995868125,
+          -0.0
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 14.765904239627613
+      }
+    ],
+    "rounding_radius_mm": 1.2,
+    "conductive_networks": 20,
+    "physical_detection_validated": false,
+    "fair_roll_validated": false,
+    "print_transform": [
+      [
+        0.0,
+        0.0,
+        -1.0,
+        0.0
+      ],
+      [
+        -0.35682208995868125,
+        0.9341723588918261,
+        0.0,
+        0.0
+      ],
+      [
+        0.934172358891826,
+        0.35682208995868125,
+        0.0,
+        19.071707332791565
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "contact_plane": "three pads flush with outer face; no raised lip",
+    "print_parts": [
+      {
+        "name": "PLA_2",
+        "slot": 2
+      },
+      {
+        "name": "CONDUCTEUR_4",
+        "slot": 4
+      },
+      {
+        "name": "TPU_AMS_1",
+        "slot": 1
+      }
+    ]
+  },
+  {
+    "watertight": true,
+    "overlap_mm3": {
+      "0-1": 8.034780406901115e-15,
+      "0-2": 3.932844140592283e-06,
+      "1-2": 5.743476305447234e-17
+    },
+    "volumes_mm3": [
+      17326.39798853399,
+      1248.035001716068,
+      477.93906278382286
+    ],
+    "model_id": "V19_D12_PUC5_38mm_A",
+    "die_type": "D12",
+    "technology": "PUC5",
+    "serial": "A",
+    "nominal_max_span_mm": 38,
+    "actual_max_span_mm": 37.369647769075776,
+    "faces": [
+      {
+        "bottom_face": 1,
+        "top_result": 12,
+        "triangle_sides_mm": [
+          8,
+          8,
+          11
+        ],
+        "pad_centers_face_mm": [
+          [
+            3.073576026768774,
+            -1.619026308582851
+          ],
+          [
+            1.0030236659486074,
+            6.108380301729696
+          ],
+          [
+            -4.755499998172554,
+            -3.263887578018333
+          ]
+        ],
+        "normal": [
+          -0.8506508083080166,
+          0.0,
+          -0.5257311121903647
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 14.37226787974803
+      },
+      {
+        "bottom_face": 2,
+        "top_result": 11,
+        "triangle_sides_mm": [
+          8,
+          8,
+          10
+        ],
+        "pad_centers_face_mm": [
+          [
+            -2.7303062912078606,
+            -1.6813620557647968
+          ],
+          [
+            5.26969370879214,
+            -1.6813620557647968
+          ],
+          [
+            -0.9803062912078605,
+            6.124885442233201
+          ]
+        ],
+        "normal": [
+          -0.8506508083080166,
+          0.0,
+          0.5257311121903647
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 13.0
+      },
+      {
+        "bottom_face": 3,
+        "top_result": 10,
+        "triangle_sides_mm": [
+          7,
+          8,
+          12
+        ],
+        "pad_centers_face_mm": [
+          [
+            1.0945825808308114,
+            4.113101469601402
+          ],
+          [
+            -5.752450624305828,
+            2.657719633877085
+          ],
+          [
+            4.858792260529998,
+            -2.945986678825344
+          ]
+        ],
+        "normal": [
+          -0.5257311121903647,
+          -0.8506508083080166,
+          -0.0
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 15.611242884835825
+      },
+      {
+        "bottom_face": 4,
+        "top_result": 9,
+        "triangle_sides_mm": [
+          8,
+          9,
+          12
+        ],
+        "pad_centers_face_mm": [
+          [
+            1.7040657042041512,
+            5.515852388358105
+          ],
+          [
+            -5.764577707773462,
+            2.648908791995702
+          ],
+          [
+            4.870950701695743,
+            -2.908566844601677
+          ]
+        ],
+        "normal": [
+          -0.5257311121903647,
+          0.8506508083080166,
+          -0.0
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 15.635528409469206
+      },
+      {
+        "bottom_face": 5,
+        "top_result": 8,
+        "triangle_sides_mm": [
+          7,
+          7,
+          11
+        ],
+        "pad_centers_face_mm": [
+          [
+            0.04010297919719996,
+            -1.7586680706681
+          ],
+          [
+            6.277148648515776,
+            1.4192654275087273
+          ],
+          [
+            -4.512865142229148,
+            3.5583312038546486
+          ]
+        ],
+        "normal": [
+          0.0,
+          -0.5257311121903647,
+          -0.8506508083080166
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 15.790013790744926
+      },
+      {
+        "bottom_face": 6,
+        "top_result": 7,
+        "triangle_sides_mm": [
+          8,
+          8,
+          12
+        ],
+        "pad_centers_face_mm": [
+          [
+            1.9096586925656782,
+            4.680830734040744
+          ],
+          [
+            -5.8177479177468685,
+            2.610278373220578
+          ],
+          [
+            4.929897002580185,
+            -2.727148784743087
+          ]
+        ],
+        "normal": [
+          0.0,
+          -0.5257311121903647,
+          0.8506508083080166
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 15.747644920327053
+      },
+      {
+        "bottom_face": 7,
+        "top_result": 6,
+        "triangle_sides_mm": [
+          9,
+          9,
+          9
+        ],
+        "pad_centers_face_mm": [
+          [
+            -4.500000000872475,
+            -2.0257579848680476
+          ],
+          [
+            4.499999999127525,
+            -2.0257579848680476
+          ],
+          [
+            -8.724753974842514e-10,
+            5.768470649191901
+          ]
+        ],
+        "normal": [
+          0.0,
+          0.5257311121903647,
+          -0.8506508083080166
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 14.0
+      },
+      {
+        "bottom_face": 8,
+        "top_result": 5,
+        "triangle_sides_mm": [
+          8,
+          9,
+          11
+        ],
+        "pad_centers_face_mm": [
+          [
+            4.214968553629224,
+            -2.4482965203555875
+          ],
+          [
+            2.1444161928090573,
+            5.279110089956959
+          ],
+          [
+            -4.745001393348382,
+            -3.296198961240242
+          ]
+        ],
+        "normal": [
+          -0.0,
+          0.5257311121903647,
+          0.8506508083080166
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 13.959969946977605
+      },
+      {
+        "bottom_face": 9,
+        "top_result": 4,
+        "triangle_sides_mm": [
+          7,
+          11,
+          11
+        ],
+        "pad_centers_face_mm": [
+          [
+            5.779296560052553,
+            -0.05694513176912208
+          ],
+          [
+            1.664799794005243,
+            5.60617382885551
+          ],
+          [
+            -4.714645432978387,
+            -3.3550023548781724
+          ]
+        ],
+        "normal": [
+          0.5257311121903647,
+          -0.8506508083080166,
+          -0.0
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 15.49394199303094
+      },
+      {
+        "bottom_face": 10,
+        "top_result": 3,
+        "triangle_sides_mm": [
+          7,
+          10,
+          12
+        ],
+        "pad_centers_face_mm": [
+          [
+            0.2435037522647835,
+            6.109605481150581
+          ],
+          [
+            -5.818674074226286,
+            2.609605481150581
+          ],
+          [
+            4.931019172210779,
+            -2.7236951017441573
+          ]
+        ],
+        "normal": [
+          0.5257311121903647,
+          0.8506508083080166,
+          -0.0
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 15.749693246437065
+      },
+      {
+        "bottom_face": 11,
+        "top_result": 2,
+        "triangle_sides_mm": [
+          7,
+          7,
+          12
+        ],
+        "pad_centers_face_mm": [
+          [
+            -0.17636494684879445,
+            -1.6085369153259814
+          ],
+          [
+            6.218453256649412,
+            1.2386195862046203
+          ],
+          [
+            -5.6920311457657276,
+            2.701616954563727
+          ]
+        ],
+        "normal": [
+          0.8506508083080166,
+          0.0,
+          -0.5257311121903647
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 16.91048440241514
+      },
+      {
+        "bottom_face": 12,
+        "top_result": 1,
+        "triangle_sides_mm": [
+          9,
+          9,
+          10
+        ],
+        "pad_centers_face_mm": [
+          [
+            -4.402217845617591,
+            -2.775422705215819
+          ],
+          [
+            4.597782154382409,
+            -2.775422705215819
+          ],
+          [
+            -0.9577734011731462,
+            5.539371487615162
+          ]
+        ],
+        "normal": [
+          0.8506508083080166,
+          0.0,
+          0.5257311121903647
+        ],
+        "pad_diameter_mm": 5,
+        "bridge_top_depth_mm": 1,
+        "bridge_bottom_depth_mm": 1.6,
+        "marker_bbox_span_mm": 14.0
+      }
+    ],
+    "rounding_radius_mm": 1.2,
+    "conductive_networks": 12,
+    "physical_detection_validated": false,
+    "fair_roll_validated": false,
+    "print_transform": [
+      [
+        0.5257311121903647,
+        0.0,
+        -0.8506508083080166,
+        0.0
+      ],
+      [
+        0.0,
+        1.0,
+        0.0,
+        0.0
+      ],
+      [
+        0.8506508083080166,
+        0.0,
+        0.5257311121903647,
+        15.098434979467074
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        1.0
+      ]
+    ],
+    "contact_plane": "three pads flush with outer face; no raised lip",
+    "print_parts": [
+      {
+        "name": "PLA_2",
+        "slot": 2
+      },
+      {
+        "name": "CONDUCTEUR_4",
+        "slot": 4
+      },
+      {
+        "name": "TPU_AMS_1",
+        "slot": 1
+      }
+    ]
+  },
+  {
+    "watertight": true,
+    "overlap_mm3": {
+      "0-1": 1.1275702593849246e-17,
+      "0-2": 9.683358964736438e-14,
+      "0-3": 0.0,
+      "1-2": 0.0,
+      "1-3": 7.129803836445729e-16,
+      "2-3": 1.3114509478384662e-15
+    },
+    "volumes_mm3": [
+      3740.283825109888,
+      200.74439609761203,
+      3716.20554113375,
+      200.74439609761225
+    ],
+    "model_id": "V19_D6_MAG5x2_COTE20mm_A",
+    "die_type": "D6",
+    "technology": "MAG",
+    "serial": "A",
+    "nominal_max_span_mm": 34.64101615137754,
+    "actual_max_span_mm": 32.874017779033224,
+    "side_mm": 20.0,
+    "faces": [
+      {
+        "bottom_face": 1,
+        "top_result": 6,
+        "normal": [
+          -1.0,
+          -0.0,
+          -0.0
+        ],
+        "ideal_vertical_dipole_projection": -0.8451542547285166
+      },
+      {
+        "bottom_face": 2,
+        "top_result": 5,
+        "normal": [
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "ideal_vertical_dipole_projection": 0.1690308509457033
+      },
+      {
+        "bottom_face": 3,
+        "top_result": 4,
+        "normal": [
+          -0.0,
+          -0.0,
+          -1.0
+        ],
+        "ideal_vertical_dipole_projection": 0.50709255283711
+      },
+      {
+        "bottom_face": 4,
+        "top_result": 3,
+        "normal": [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        "ideal_vertical_dipole_projection": -0.50709255283711
+      },
+      {
+        "bottom_face": 5,
+        "top_result": 2,
+        "normal": [
+          0.0,
+          1.0,
+          -0.0
+        ],
+        "ideal_vertical_dipole_projection": -0.1690308509457033
+      },
+      {
+        "bottom_face": 6,
+        "top_result": 1,
+        "normal": [
+          1.0,
+          -0.0,
+          -0.0
+        ],
+        "ideal_vertical_dipole_projection": 0.8451542547285166
+      }
+    ],
+    "magnet": {
+      "type": "NdFeB axial disk",
+      "diameter_mm": 5,
+      "thickness_mm": 2,
+      "grade": "N52 preferred; N45/N48 require calibration",
+      "cavity_diameter_mm": 5.4,
+      "cavity_depth_mm": 2.4,
+      "axis": [
+        -0.8451542547285166,
+        0.1690308509457033,
+        0.50709255283711
+      ],
+      "center": [
+        0,
+        0,
+        0
+      ]
+    },
+    "ideal_level_gap": 0.3380617018914066,
+    "rounding_radius_mm": 1.2,
+    "physical_detection_validated": false,
+    "fair_roll_validated": false,
+    "condition": "controlled reading zone; magnet only",
+    "half_print_transforms": [
+      [
+        [
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          -1.0,
+          0.0,
+          0.0,
+          9.999999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      [
+        [
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          1.0,
+          0.0,
+          0.0,
+          9.999999999999998
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ]
+    ],
+    "assembly": "3 asymmetric PLA pegs; glue pocket and seam; no steel or extra magnets"
+  }
+]

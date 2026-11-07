@@ -1,0 +1,113 @@
+{
+  "physical_detection_validated": false,
+  "models": [
+    {
+      "id": "V19_D20_PUC5_48mm_A",
+      "networks": 20,
+      "minimum_insulation_gap_mm": 1.294014937518688,
+      "contact_areas_mm2": [
+        58.86281630743437,
+        58.86281630260724,
+        58.86281630715405,
+        58.862816302662154,
+        58.86281630220073,
+        58.86281630892816,
+        58.862816303723974,
+        58.862816308795445,
+        58.862816298027546,
+        58.862816311362366,
+        58.86281630630866,
+        58.862816311935,
+        58.862816310822666,
+        58.8628163014907,
+        58.86281630813305,
+        58.86281630362532,
+        58.86281630667912,
+        58.862816302323445,
+        58.86281631047197,
+        58.862816311086036
+      ],
+      "rounded_surface_PLA_area_mm2": 0.0,
+      "watertight": true
+    },
+    {
+      "id": "V19_D12_PUC5_38mm_A",
+      "networks": 12,
+      "minimum_insulation_gap_mm": 0.699719256966133,
+      "contact_areas_mm2": [
+        58.86281630510287,
+        58.8628162989901,
+        58.862816308253514,
+        58.86281630880302,
+        58.86281630762683,
+        58.86281630593777,
+        58.862816307720465,
+        58.86281630524929,
+        58.86281630533826,
+        58.862816306308375,
+        58.86281630320755,
+        58.86281630637448
+      ],
+      "rounded_surface_PLA_area_mm2": 0.0,
+      "watertight": true
+    },
+    {
+      "id": "V19_D6_MAG5x2_COTE20mm_A",
+      "magnet_fits": true,
+      "six_distinct_ideal_levels": true,
+      "watertight": true
+    }
+  ],
+  "projects": [
+    {
+      "file": "01_TROIS_DES_PUC5_ET_AIMANT.3mf",
+      "slots_used": [
+        1,
+        2,
+        4
+      ],
+      "filaments_identical_to_reference": true,
+      "parts": 10
+    },
+    {
+      "file": "02_D12_D20_PUC5_SEULS.3mf",
+      "slots_used": [
+        1,
+        2,
+        4
+      ],
+      "filaments_identical_to_reference": true,
+      "parts": 6
+    },
+    {
+      "file": "individuels\\D6_AIMANT_DEUX_COQUES.3mf",
+      "slots_used": [
+        1,
+        2
+      ],
+      "filaments_identical_to_reference": true,
+      "parts": 4
+    },
+    {
+      "file": "individuels\\V19_D12_PUC5_38mm_A.3mf",
+      "slots_used": [
+        1,
+        2,
+        4
+      ],
+      "filaments_identical_to_reference": true,
+      "parts": 3
+    },
+    {
+      "file": "individuels\\V19_D20_PUC5_48mm_A.3mf",
+      "slots_used": [
+        1,
+        2,
+        4
+      ],
+      "filaments_identical_to_reference": true,
+      "parts": 3
+    }
+  ],
+  "codebook_unique_triangles": 32
+}
