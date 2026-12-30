@@ -1,6 +1,11 @@
 # Dés PUC passifs à trois contacts
 
-![Logo](assets/logo.svg)
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/mandragore/dessin-blanc.png">
+    <img src="assets/mandragore/dessin.png" width="320" alt="Dés PUC passifs à trois contacts">
+  </picture>
+</p>
 
 [Mandragore.ai](https://mandragore.ai) · Maitresinh@500nuancesdegeek.fr
 
